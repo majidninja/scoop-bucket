@@ -1,16 +1,13 @@
 {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "description": "Terminal and remote-access client: SSH, SFTP, tunnels, RDP and VNC desktops, serial, Telnet and local shells",
     "homepage": "https://github.com/majidninja/marsa",
     "license": "GPL-3.0-or-later",
-    "suggest": {
-        "vcredist": "extras/vcredist2022"
-    },
     "notes": "The 'marsa' command is the console program (marsa.com); the Start menu shortcut opens the window.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/majidninja/marsa/releases/download/v0.4.3/marsa-windows-x86_64.zip",
-            "hash": "5a4013e77f5e53b1f1a0922da93b573d27a27f87f802a0d4a4400e37273a6192"
+            "url": "https://github.com/majidninja/marsa/releases/download/v0.4.4/marsa-windows-x86_64.zip",
+            "hash": "4162c28cd43fe0ee13284df162a76acc3bb8093107b07c7a768cba1f1615ad7d"
         }
     },
     "extract_dir": "marsa",
